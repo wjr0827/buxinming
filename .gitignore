@@ -1,0 +1,6 @@
+# 本地压片产物，走 Release 附件，不进仓库
+*.mp4
+*.mov
+*.mkv
+.DS_Store
+Thumbs.db
